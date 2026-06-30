@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeekUp - Festival de Cultura Geek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-pVn8d8Kx7dBf8lmE0L+kZ8zX4Rqe6Bz1dC7KZzgLh+hVSw5b6bo7poeNxP+Ei2VXfqBlo2AsPdK0yPja2Lp3Hg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="page" data-theme="light">
+    <header class="site-header">
+      <div class="brand"><a href="index.html">GeekUp</a></div>
+      <nav class="main-nav">
+        <a href="index.html">Início</a>
+        <a href="atracoes.html">Atrações</a>
+        <a href="cronograma.html">Cronograma</a>
+        <a href="cadastro.html">Pré-Cadastro</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" aria-label="Mudar tema">Modo Escuro</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Festival Geek 2026</p>
+          <h1>GeekUp</h1>
+          <p class="hero-description">Um portal de eventos para fãs de cultura geek com atrações, painel de convidados, oficinas e muito entretenimento.</p>
+          <div class="hero-actions">
+            <button id="join-btn" class="primary-btn">Participar</button>
+            <span id="count-display">Inscritos: <strong>150</strong></span>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="img/pessoas_a.avif" alt="Público assistindo a um evento geek">
+        </div>
+      </section>
+
+      <section class="highlights">
+        <div class="highlight-card">
+          <h2>Eventos</h2>
+          <p>Mais de 20 atividades com cosplay, jogos e cultura pop.</p>
+        </div>
+        <div class="highlight-card">
+          <h2>Convidados</h2>
+          <p>Palestras com autores, ilustradores e criadores da cena geek.</p>
+        </div>
+        <div class="highlight-card">
+          <h2>Comunidade</h2>
+          <p>Encontros, desafios e experiências para toda a família.</p>
+        </div>
+      </section>
+
+      <section class="overview">
+        <h2>O que você encontra no GeekUp</h2>
+        <div class="overview-grid">
+          <article>
+            <i class="fas fa-gamepad"></i>
+            <h3>Playtests</h3>
+            <p>Área de jogos retrô, lançamentos e torneios com prêmios.</p>
+          </article>
+          <article>
+            <i class="fas fa-mask"></i>
+            <h3>Cosplay</h3>
+            <p>Desfiles, premiações e oficinas de figurinos criativos.</p>
+          </article>
+          <article>
+            <i class="fas fa-book"></i>
+            <h3>Palestras</h3>
+            <p>Debates sobre quadrinhos, filmes, séries e tecnologia.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>GeekUp © 2026 | Divulgação de eventos geek com HTML, CSS e JavaScript.</p>
+      <p>Desenvolvido como versão estática para apresentação de atrações e pré-cadastro.</p>
+    </footer>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

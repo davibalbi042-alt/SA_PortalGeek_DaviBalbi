@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pré-Cadastro | GeekUp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-pVn8d8Kx7dBf8lmE0L+kZ8zX4Rqe6Bz1dC7KZzgLh+hVSw5b6bo7poeNxP+Ei2VXfqBlo2AsPdK0yPja2Lp3Hg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="page" data-theme="light">
+    <header class="site-header">
+      <div class="brand"><a href="index.html">GeekUp</a></div>
+      <nav class="main-nav">
+        <a href="index.html">Início</a>
+        <a href="atracoes.html">Atrações</a>
+        <a href="cronograma.html">Cronograma</a>
+        <a href="cadastro.html">Pré-Cadastro</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" aria-label="Mudar tema">Modo Escuro</button>
+    </header>
+
+    <main>
+      <section class="page-heading">
+        <h1>Pré-Cadastro</h1>
+        <p>Deixe seus dados e manifeste interesse em um dos eventos do GeekUp.</p>
+      </section>
+
+      <section class="form-section">
+        <form id="interest-form" >
+          <div class="field-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" required placeholder="Seu nome completo">
+          </div>
+          <div class="field-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required placeholder="seu@exemplo.com">
+          </div>
+          <div class="field-group">
+            <label for="city">Cidade</label>
+            <select id="city" name="city" required>
+              <option value="">Escolha a cidade</option>
+              <option>São Paulo</option>
+              <option>Rio de Janeiro</option>
+              <option>Belo Horizonte</option>
+              <option>Curitiba</option>
+              <option>Porto Alegre</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="age-range">Faixa etária</label>
+            <select id="age-range" name="age-range" required>
+              <option value="">Escolha a faixa etária</option>
+              <option>Menos de 18</option>
+              <option>18 a 24</option>
+              <option>25 a 34</option>
+              <option>35 a 44</option>
+              <option>45 ou mais</option>
+            </select>
+          </div>
+          <div class="field-group full-width">
+            <label for="event-interest">Evento de interesse</label>
+            <select id="event-interest" name="event-interest" required>
+              <option value="">Escolha o evento</option>
+              <option>Oficina de Miniaturas</option>
+              <option>Desfile Cosplay</option>
+              <option>Painel de Convidados</option>
+              <option>Espaço Board Games</option>
+              <option>Experiência VR</option>
+            </select>
+          </div>
+          <button type="submit" class="primary-btn">Enviar pré-cadastro</button>
+          <div id="form-message" class="form-message" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>GeekUp © 2026 | Pré-cadastro realizado com validação HTML e mensagem de sucesso.</p>
+    </footer>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
